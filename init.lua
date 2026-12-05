@@ -574,12 +574,10 @@ require('lazy').setup({
         },
         formatters = {
           ['clang-format'] = {
-            cwd = root_cwd { '.clang-format', '_clang-format' },
-            require_cwd = true,
+            prepend_args = { '--style=file', '--fallback-style=google' },
           },
           prettierd = {
             cwd = root_cwd { '.prettierrc', '.prettierrc.json', '.prettierrc.yaml', '.prettierrc.yml', 'prettier.config.js', 'prettier.config.mjs' },
-            require_cwd = true,
           },
           rustfmt = {
             cwd = root_cwd { 'rustfmt.toml', '.rustfmt.toml', 'Cargo.toml' },
