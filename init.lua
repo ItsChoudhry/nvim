@@ -574,7 +574,7 @@ require('lazy').setup({
         },
         formatters = {
           ['clang-format'] = {
-            prepend_args = { '--style=file', '--fallback-style=google' },
+            prepend_args = { '--style=file', '--fallback-style=LLVM' },
           },
           prettierd = {
             cwd = root_cwd { '.prettierrc', '.prettierrc.json', '.prettierrc.yaml', '.prettierrc.yml', 'prettier.config.js', 'prettier.config.mjs' },
